@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31515.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CEB APP CALCULATER", "CEB APP CALCULATER\CEB APP CALCULATER.csproj", "{1876C4E0-2950-425E-A9EB-4A1C277C66C6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1876C4E0-2950-425E-A9EB-4A1C277C66C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1876C4E0-2950-425E-A9EB-4A1C277C66C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1876C4E0-2950-425E-A9EB-4A1C277C66C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1876C4E0-2950-425E-A9EB-4A1C277C66C6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0FD25890-FDC5-4634-B6A6-1E7CE73399C1}
+	EndGlobalSection
+EndGlobal
